@@ -1,0 +1,77 @@
+:root {
+  --who-orange: #E67E22;
+  --who-brown: #5D4037;
+  --who-gold: #F1C40F;
+  --who-cream: #FFF8E7;
+  --mime-purple: #6C3483;
+  --mime-violet: #4A235A;
+  --mime-blue: #3498DB;
+  --mime-lavender: #D2B4DE;
+  --gold: #F1C40F;
+  --bg-dark: #0F0A1A;
+  --text-light: #FDFEFE;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-dark);
+  color: var(--text-light);
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font-family: 'Fredoka', sans-serif;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+h1, h2, h3 {
+  font-family: 'Fredoka', sans-serif;
+  margin: 0;
+}
+
+.arcade-button {
+  background: linear-gradient(135deg, #0A5EC9, #003B8F);
+  color: #fff;
+  padding: 16px 32px;
+  font-size: 1.4rem;
+  font-weight: 700;
+  border-radius: 50px;
+  box-shadow: 0 8px 0 #002B6B, 0 12px 20px rgba(0,0,0,0.4);
+  transition: all 0.15s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.arcade-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 0 #002B6B, 0 14px 25px rgba(0,0,0,0.5);
+}
+
+.arcade-button:active {
+  transform: translateY(6px);
+  box-shadow: 0 2px 0 #002B6B, 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.mime-button {
+  background: linear-gradient(135deg, #8E44AD, #6C3483);
+  box-shadow: 0 8px 0 #4A235A, 0 12px 20px rgba(0,0,0,0.4);
+}
+
+.mime-button:hover {
+  box-shadow: 0 10px 0 #4A235A, 0 14px 25px rgba(0,0,0,0.5);
+}
+
+.mime-button:active {
+  box-shadow: 0 2px 0 #4A235A, 0 4px 10px rgba(0,0,0,0.3);
+}
